@@ -1,0 +1,77 @@
+{
+  "book_id": "soviet-dissident-metafictional-technological-anxiety",
+  "title": "The Bronchial Metropolis",
+  "tagline": "In a city of sanctioned silence, a dissident discovers the state's most terrifying invention: paper that breathes, and a narrative that consumes all who read it.",
+  "target_words": 64891,
+  "actual_words": 64891,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Animation of Ideology",
+    "The Body of the State",
+    "Metafictional Paranoia",
+    "Technological Hauntology"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Subtle Inhalation of Paper",
+      "words": 5407
+    },
+    {
+      "ch": 2,
+      "title": "A Dialect of Mundane Lies",
+      "words": 5407
+    },
+    {
+      "ch": 3,
+      "title": "The Stage Set of Ideological Tourism",
+      "words": 5407
+    },
+    {
+      "ch": 4,
+      "title": "The Warden in the Narrative Grid",
+      "words": 5407
+    },
+    {
+      "ch": 5,
+      "title": "A Specimen Jar Screwed Shut",
+      "words": 5407
+    },
+    {
+      "ch": 6,
+      "title": "The Grown Frame of a Mouth",
+      "words": 5407
+    },
+    {
+      "ch": 7,
+      "title": "The Architectural Grind of Death",
+      "words": 5407
+    },
+    {
+      "ch": 8,
+      "title": "An Ecology of Statecraft",
+      "words": 5407
+    },
+    {
+      "ch": 9,
+      "title": "The Tooth in the Foundation",
+      "words": 5407
+    },
+    {
+      "ch": 10,
+      "title": "The Bronchial Metropolis",
+      "words": 5407
+    },
+    {
+      "ch": 11,
+      "title": "A Cathedral of Sanctioned Silence",
+      "words": 5407
+    },
+    {
+      "ch": 12,
+      "title": "The Peaceful Chest of Paper",
+      "words": 5407
+    }
+  ]
+}
